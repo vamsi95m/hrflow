@@ -1,0 +1,63 @@
+.btn-icon {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 6px 8px;
+  color: #00d4ff;
+  transition: all 0.3s ease;
+  margin-right: 8px;
+}
+
+.btn-icon:hover {
+  color: #ffffff;
+  background: rgba(0, 212, 255, 0.2);
+  border-radius: 4px;
+}
+
+.btn-icon.danger {
+  color: #ff006e;
+}
+
+.btn-icon.danger:hover {
+  color: #ffffff;
+  background: rgba(255, 0, 110, 0.2);
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+.form-group.checkbox {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 25px;
+}
+
+.form-group.checkbox input {
+  width: auto;
+  margin: 0;
+}
+
+.form-group.checkbox label {
+  margin: 0;
+  font-weight: 400;
+  color: #ffffff !important;
+}
+
+@media (max-width: 768px) {
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .page-header {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .page-header .btn {
+    width: 100%;
+  }
+}

@@ -1,0 +1,132 @@
+.admin-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.admin-header {
+  margin-bottom: 30px;
+}
+
+.admin-header h1 {
+  font-size: 32px;
+  color: #1a1a1a;
+  margin-bottom: 10px;
+}
+
+.admin-header p {
+  color: #666;
+  font-size: 16px;
+}
+
+.stat-icon.tenants {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+.stat-icon.employees {
+  background: linear-gradient(135deg, #f093fb, #f5576c);
+}
+
+.stat-icon.payroll {
+  background: linear-gradient(135deg, #4facfe, #00f2fe);
+}
+
+.stat-icon.epf {
+  background: linear-gradient(135deg, #43e97b, #38f9d7);
+}
+
+.recent-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.recent-item {
+  padding: 15px;
+  background: #f9fafb;
+  border-radius: 8px;
+  border-left: 4px solid #2563eb;
+}
+
+.recent-item h4 {
+  margin: 0 0 5px 0;
+  color: #1a1a1a;
+  font-size: 14px;
+}
+
+.recent-item p {
+  margin: 0 0 5px 0;
+  color: #666;
+  font-size: 13px;
+}
+
+.recent-item small {
+  color: #999;
+  font-size: 12px;
+}
+
+.table-responsive {
+  overflow-x: auto;
+}
+
+.tenant-details {
+  margin: 20px 0;
+}
+
+.detail-row {
+  display: grid;
+  grid-template-columns: 150px 1fr;
+  gap: 20px;
+  padding: 15px 0;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.detail-row:last-child {
+  border-bottom: none;
+}
+
+.detail-row label {
+  font-weight: 600;
+  color: #1a1a1a;
+  font-size: 14px;
+}
+
+.detail-row p {
+  color: #666;
+  margin: 0;
+  font-size: 14px;
+}
+
+.info-box {
+  background: #f0f9ff;
+  border: 1px solid #bfdbfe;
+  border-radius: 6px;
+  padding: 15px;
+  margin-bottom: 20px;
+}
+
+.info-box p {
+  margin: 5px 0;
+  color: #1e40af;
+  font-size: 13px;
+}
+
+.info-box strong {
+  color: #1e40af;
+}
+
+@media (max-width: 768px) {
+  .detail-row {
+    grid-template-columns: 1fr;
+    gap: 5px;
+  }
+
+  .admin-header h1 {
+    font-size: 24px;
+  }
+
+  .recent-list {
+    grid-template-columns: 1fr;
+  }
+}
